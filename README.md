@@ -1,8 +1,8 @@
 # MolPly — 2D Chemical Structure Editor
 
-- **Live Web App**: https://sbtimlee-git.github.io/molply-public/
-- **Windows Desktop Download (`.exe`)**: https://github.com/sbtimlee-git/molply-public/releases/tag/windows-latest
-- **버그 제보 / 피드백 (Issues)**: https://github.com/sbtimlee-git/molply-public/issues
+- **Live Web App**: https://sbtimlee-git.github.io/molply/
+- **Windows Desktop Download (`.exe`)**: https://github.com/sbtimlee-git/molply/releases/tag/windows-latest
+- **버그 제보 / 피드백 (Issues)**: https://github.com/sbtimlee-git/molply/issues
 
 웹 브라우저 및 Windows 데스크톱에서 바로 사용할 수 있는 2D 화학 구조 에디터 **MolPly**의 공식 배포 저장소입니다.
 
